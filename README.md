@@ -19,4 +19,4 @@ The dataset is clean and ready to use for forecasting experiments and other anal
 
 1. Clone this repository:
    ```bash
-   git clone 
+   git clone https://github.com/regor-unimore/Reducing-perishable-food-loss-through-demand-forecasting.git
